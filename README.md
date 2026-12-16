@@ -1,8 +1,8 @@
-# DocuLens
+# DocuLens · PDF ingestion prototype
 
-DocuLens is an evidence-first technical document intelligence prototype. Its goal is to answer questions about PDF documents using retrieved source evidence, page-level citations, explicit abstention when evidence is insufficient, and schema-validated structured output.
+For question answering, hybrid search and citations, use **[DocuLens V3](https://github.com/anuushka-dev/Doculens-V3)**. The [v2 project](https://github.com/anuushka-dev/Doculens-v2) documents the local Ollama workflow.
 
-**Current status:** Phase 0 feasibility work and the initial PDF ingestion API are implemented. Retrieval, grounded question answering, structured extraction, and the user interface are not yet complete.
+This first version explores what happens before a question reaches the model. It validates uploaded PDFs, extracts text page by page and records the source information needed for later retrieval.
 
 ## Current capabilities
 
