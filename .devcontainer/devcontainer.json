@@ -1,0 +1,13 @@
+{
+  "name": "DocuLens API",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "forwardPorts": [
+    8010
+  ],
+  "portsAttributes": {
+    "8010": {
+      "label": "DocuLens API",
+      "onAutoForward": "notify"
+    }
+  }
+}

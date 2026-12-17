@@ -4,6 +4,22 @@ For question answering, hybrid search and citations, use **[DocuLens V3](https:/
 
 This first version explores what happens before a question reaches the model. It validates uploaded PDFs, extracts text page by page and records the source information needed for later retrieval.
 
+## Run in GitHub Codespaces
+
+[Open DocuLens API in Codespaces](https://codespaces.new/anuushka-dev/Doculens). Choose `main`, click **Create codespace**, then open **Terminal → New Terminal** and run this from the repository root.
+
+```sh
+bash .devcontainer/run.sh
+```
+
+When the server is ready, open **Ports → 8010 → Open in Browser**. Append `/docs` to the address and expand **POST /documents/extract**. Select **Try it out**, choose a text-based PDF and click **Execute**. To use the bundled sample without downloading it, run the command below in a second terminal. Look for extracted text with page numbers.
+
+```sh
+curl -fsS -F file=@sample_docs/nist_sp_800_63_4.pdf http://127.0.0.1:8010/documents/extract
+```
+
+Press **Ctrl+C** to stop the server. Save your changes and [stop the codespace](https://github.com/codespaces) to end compute usage.
+
 ## Current capabilities
 
 - FastAPI application with a health endpoint.
